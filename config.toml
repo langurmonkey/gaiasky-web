@@ -116,12 +116,12 @@ date_format = "2 Jan 2006"
 copyright = "The Gaia Sky Project"
 
 [params.release]
-version = "3.9.2"
-versionFlat = "3_9_2"
-versionBuild = "3.9.2.95a9305a9"
-build = "95a9305a9"
-date = "2026-10-27T07:50:46"
-post = "/news/2026/gaiasky_3.9.2"
+version = "4.0.0"
+versionFlat = "4_0_0"
+versionBuild = "4.0.0.9d427e60d"
+build = "9d427e60d"
+date = "2026-12-02T10:00:00"
+post = "/news/2026/gaiasky_4.0.0"
 
 [params.meta]
 description = "Homepage of Gaia Sky, an open source 3D universe platform"

@@ -6,7 +6,7 @@ tags = ["release"]
 author = "tsagrista"
 categories = ["release", "version"]
 math = true
-draft = true
+draft = false
 +++
 
 **Gaia Sky 4 is here**. This new major version of Gaia Sky celebrates the release of the extraordinary **Gaia Data Release 4** [^1]. Naturally, a major part of this release consists of the publication of new datasets based on DR4: the [star catalogs](/news/2026/gaia-dr4-catalogs/), the asteroids/SSO dataset, and the black holes dataset. They are all available in Gaia Sky 4.0 via the dataset manager, as usual.
