@@ -1,7 +1,7 @@
 +++
 title = "Gaia Sky 4.0.0"
 description = "New release coinciding with the publication of Gaia DR4"
-date = 2026-12-02
+date = 2026-12-02T09:00:00
 tags = ["release"]
 author = "tsagrista"
 categories = ["release", "version"]
