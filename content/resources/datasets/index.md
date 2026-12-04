@@ -966,6 +966,34 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 </details>
 
 <h2 id='catalog-gal'>Galaxy catalogs</h2>
+<a href='#catalog-dr4-qso'></a><details id="catalog-dr4-qso">
+<summary>
+<h3>Gaia DR4 Quasars <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/qso/dr4/v01_20261204/index.html' title='Gaia DR4 Quasars files'>🔗</a></span>
+<a href='gaiasky://load?dataset=catalog-dr4-qso' title='Open "Gaia DR4 Quasars" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
+<br/><i class="gs-streamline-galaxy-2-solid" title="Type: catalog-gal"></i> <code title="Key: catalog-dr4-qso">catalog-dr4-qso</code></h3>
+<img src="/img/datasets/catalog-gal.jpg" title="catalog-gal"></img>
+</summary>
+<article>
+<div class='article-content'>
+<div class='description'>810k quasar candidates from Gaia DR4 (Gaia Quasar Candidate Sample, QSOC) with comoving distances derived from their QSOC redshifts using a flat Lambda-CDM cosmology (H0=67.66 km/s/Mpc, Omega_m=0.30966). Contains the quasars with processing flags from QSOC 0 (no warnings), 1 (z ambiguous), and 4 (z low-score).</div>
+
+- **Type:** `catalog-gal`
+- **Dataset version:** v1
+- **Minimum Gaia Sky version:** 4.0.0
+- **Size:** 65.4MiB <span class='unimportant'>(68541914)</span>
+- **Number of objects:** N/A <span class='unimportant'>(N/A)</span>
+- **Creator:** Toni Sagristà, tsagrista@ari.uni-heidelberg.de
+- **Credits:**
+   - ESA/Gaia/DPAC
+- **Sources/links:**
+   - [https://www.cosmos.esa.int/web/gaia/data-release-4](https://www.cosmos.esa.int/web/gaia/data-release-4)
+   - [https://gaiasky.space](https://gaiasky.space)
+- **Files:**
+     - [https://repository.gaiasky.space/catalog/qso/dr4/v01_20261204/index.html](https://repository.gaiasky.space/catalog/qso/dr4/v01_20261204/index.html)
+</div>
+</article>
+</details>
+
 <a href='#catalog-nbg'></a><details id="catalog-nbg">
 <summary>
 <h3>NEARGALCAT <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/galaxies/nbg/v018_20261123/index.html' title='NEARGALCAT files'>🔗</a></span>
