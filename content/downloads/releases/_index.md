@@ -15,6 +15,18 @@ You can also browse **all Gaia Sky** tags in our [repository](https://codeberg.o
 
 <section class="releases-list">
 <div class="releaseentry">
+<a href="./v4.0.1" class="versionlink">
+<i class="gs-mdi-tag tag"></i>
+<div class="release">
+Gaia Sky 4.0.1
+</div>
+<a href='https://codeberg.org/gaiasky/gaiasky/commit/54364543a' target='_blank'><code class="build">54364543a</code></a>
+<div class="releasedate">
+<i class="gs-mdi-calendar calendar"></i>
+<time datetime="2026-12-04T09:28:03" title="Published: 2026-12-04T09:28:03">2026-12-04</time></div>
+</a>
+</div>
+<div class="releaseentry">
 <a href="./v4.0.0" class="versionlink">
 <i class="gs-mdi-tag tag"></i>
 <div class="release">
