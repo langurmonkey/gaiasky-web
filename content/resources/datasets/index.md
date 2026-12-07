@@ -77,31 +77,6 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 </details>
 
 <h2 id='catalog-lod'>Level-of-detail catalogs</h2>
-<a href='#gaia-dr3-geodist'></a><details id="gaia-dr3-geodist">
-<summary>
-<h3>Gaia DR3 bayesian distances <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/008-geodist/v02_20221117/index.html' title='Gaia DR3 bayesian distances files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-geodist' title='Open "Gaia DR3 bayesian distances" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-geodist">gaia-dr3-geodist</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3. Contains all stars with bayesian distances as determined by Bailer-Jones et. al.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 109.3GiB <span class='unimportant'>(117384320464)</span>
-- **Number of objects:** 1.47B <span class='unimportant'>(1465231014)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Sources/links:**
-   - [https://iopscience.iop.org/article/10.3847/1538-3881/abd806](https://iopscience.iop.org/article/10.3847/1538-3881/abd806)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/008-geodist/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/008-geodist/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
 <a href='#gaia-dr4-lod-plx-14M'></a><details id="gaia-dr4-lod-plx-14M">
 <summary>
 <h3>Gaia DR4 14M (LOD) <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr4/catalog-gaia-dr4-lod-plx-14M/v001_20260924/index.html' title='Gaia DR4 14M (LOD) files'>🔗</a></span>
@@ -299,278 +274,6 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 </article>
 </details>
 
-<a href='#gaia-dr3-bright'></a><details id="gaia-dr3-bright">
-<summary>
-<h3>Gaia DR3 bright <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-bright">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/006-bright/v02_20221117/index.html' title='Gaia DR3 bright files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-bright' title='Open "Gaia DR3 bright" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-bright">gaia-dr3-bright</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with the brightest stars in the catalog. Contains all stars with up to 90%/1% bright/faint parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 863.0MiB <span class='unimportant'>(904931436)</span>
-- **Number of objects:** 11.27M <span class='unimportant'>(11269665)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-bright](#gaia-dr4-lod-bright)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/006-bright/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/006-bright/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-default'></a><details id="gaia-dr3-default">
-<summary>
-<h3>Gaia DR3 default <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-14M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/000-default/v03_20240423/index.html' title='Gaia DR3 default files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-default' title='Open "Gaia DR3 default" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-default">gaia-dr3-default</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3, with a good balance between good distances and number of stars. Contains all stars with up to 20%/1.5% bright/faint parallax relative error, and all Hipparcos stars.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.6.1
-- **Size:** 1.1GiB <span class='unimportant'>(1213474126)</span>
-- **Number of objects:** 15.13M <span class='unimportant'>(15127025)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-14M](#gaia-dr4-lod-plx-14M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/000-default/v03_20240423/index.html](https://repository.gaiasky.space/catalog/dr3/000-default/v03_20240423/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-extralarge'></a><details id="gaia-dr3-extralarge">
-<summary>
-<h3>Gaia DR3 extra large <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-856M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/005-extralarge/v02_20221117/index.html' title='Gaia DR3 extra large files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-extralarge' title='Open "Gaia DR3 extra large" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-extralarge">gaia-dr3-extralarge</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with an extremely large number of stars. Contains all stars with up to 95% parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 52.8GiB <span class='unimportant'>(56672114111)</span>
-- **Number of objects:** 707.16M <span class='unimportant'>(707157643)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-856M](#gaia-dr4-lod-plx-856M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/005-extralarge/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/005-extralarge/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-fidelity'></a><details id="gaia-dr3-fidelity">
-<summary>
-<h3>Gaia DR3 fidelity <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-856M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/009-fidelity/v02_20221117/index.html' title='Gaia DR3 fidelity files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-fidelity' title='Open "Gaia DR3 fidelity" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-fidelity">gaia-dr3-fidelity</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3. Contains all stars for which the fidelity value is > 0.5.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 29.4GiB <span class='unimportant'>(31516391181)</span>
-- **Number of objects:** 393.68M <span class='unimportant'>(393678770)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-856M](#gaia-dr4-lod-plx-856M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/009-fidelity/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/009-fidelity/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-large'></a><details id="gaia-dr3-large">
-<summary>
-<h3>Gaia DR3 large <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-856M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/003-large/v02_20221117/index.html' title='Gaia DR3 large files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-large' title='Open "Gaia DR3 large" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-large">gaia-dr3-large</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with a large number of stars. Contains all stars with up to 50%/12.5% bright/faint parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 9.1GiB <span class='unimportant'>(9788956560)</span>
-- **Number of objects:** 122.18M <span class='unimportant'>(122183859)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-856M](#gaia-dr4-lod-plx-856M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/003-large/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/003-large/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-medium'></a><details id="gaia-dr3-medium">
-<summary>
-<h3>Gaia DR3 medium <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-14M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/002-medium/v02_20221117/index.html' title='Gaia DR3 medium files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-medium' title='Open "Gaia DR3 medium" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-medium">gaia-dr3-medium</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with a moderate number of stars. Contains all stars with up to 30%/5% bright/faint parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 3.7GiB <span class='unimportant'>(4001198931)</span>
-- **Number of objects:** 49.94M <span class='unimportant'>(49939229)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-14M](#gaia-dr4-lod-plx-14M)
-- **Sources/links:**
-   - [https://repository.gaiasky.space/catalog/dr3/002-medium](https://repository.gaiasky.space/catalog/dr3/002-medium)
-   - [https://gaiasky.space/resources/datasets](https://gaiasky.space/resources/datasets)
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/002-medium/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/002-medium/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-photdist'></a><details id="gaia-dr3-photdist">
-<summary>
-<h3>Gaia DR3 photometric distances <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-photdist">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/010-photdist/v02_20221117/index.html' title='Gaia DR3 photometric distances files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-photdist' title='Open "Gaia DR3 photometric distances" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-photdist">gaia-dr3-photdist</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3. Contains all stars with photometric distances from GSP-Phot Aeneas best library using BP/RP spectra.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 35.2GiB <span class='unimportant'>(37749371374)</span>
-- **Number of objects:** 470.81M <span class='unimportant'>(470805079)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-photdist](#gaia-dr4-lod-photdist)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/010-photdist/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/010-photdist/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-ruwe'></a><details id="gaia-dr3-ruwe">
-<summary>
-<h3>Gaia DR3 RUWE <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-ruwe">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/007-ruwe/v02_20221117/index.html' title='Gaia DR3 RUWE files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-ruwe' title='Open "Gaia DR3 RUWE" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-ruwe">gaia-dr3-ruwe</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3. Contains the stars for which the RUWE (re-normalized unit weight error) is <= 1.4.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 71.5GiB <span class='unimportant'>(76826010256)</span>
-- **Number of objects:** 957.75M <span class='unimportant'>(957749159)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-ruwe](#gaia-dr4-lod-ruwe)
-- **Sources/links:**
-   - [http://www.rssd.esa.int/doc_fetch.php?id=3757412](http://www.rssd.esa.int/doc_fetch.php?id=3757412)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/007-ruwe/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/007-ruwe/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-small'></a><details id="gaia-dr3-small">
-<summary>
-<h3>Gaia DR3 small <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-4M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/001-small/v02_20221117/index.html' title='Gaia DR3 small files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-small' title='Open "Gaia DR3 small" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-small">gaia-dr3-small</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with a small number of stars. Contains all stars with up to 10%/0.5% bright/faint parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 628.6MiB <span class='unimportant'>(659181456)</span>
-- **Number of objects:** 8.2M <span class='unimportant'>(8199560)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-4M](#gaia-dr4-lod-plx-4M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/001-small/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/001-small/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-verylarge'></a><details id="gaia-dr3-verylarge">
-<summary>
-<h3>Gaia DR3 very large <span class="replaced-warning" title="Replaced by: gaia-dr4-lod-plx-856M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/004-verylarge/v02_20221117/index.html' title='Gaia DR3 very large files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-verylarge' title='Open "Gaia DR3 very large" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-la-cubes" title="Type: catalog-lod"></i> <code title="Key: gaia-dr3-verylarge">gaia-dr3-verylarge</code></h3>
-<img src="/img/datasets/catalog-lod.jpg" title="catalog-lod"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with a very large number of stars. Contains all stars with up to 50% parallax relative error.</div>
-
-- **Type:** `catalog-lod`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 34.8GiB <span class='unimportant'>(37361487707)</span>
-- **Number of objects:** 466.14M <span class='unimportant'>(466144211)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-lod-plx-856M](#gaia-dr4-lod-plx-856M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/004-verylarge/v02_20221117/index.html](https://repository.gaiasky.space/catalog/dr3/004-verylarge/v02_20221117/index.html)
-</div>
-</article>
-</details>
-
 <h2 id='catalog-gaia'>Gaia star catalogs</h2>
 <a href='#catalog-variablestars-dr3'></a><details id="catalog-variablestars-dr3">
 <summary>
@@ -647,31 +350,6 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
    - [https://arxiv.org/abs/2012.02061](https://arxiv.org/abs/2012.02061)
 - **Files:**
      - [https://repository.gaiasky.space/catalog/gcns/v03_20230306/index.html](https://repository.gaiasky.space/catalog/gcns/v03_20230306/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-best'></a><details id="gaia-dr3-best">
-<summary>
-<h3>Gaia DR3 best <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/014-best/v01_20250530/index.html' title='Gaia DR3 best files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-best' title='Open "Gaia DR3 best" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-tabler-stars-filled" title="Type: catalog-gaia"></i> <code title="Key: gaia-dr3-best">gaia-dr3-best</code></h3>
-<img src="/img/datasets/catalog-gaia.jpg" title="catalog-gaia"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with only the very best stars in terms of parallax relative error. Contains all stars with up to 0.4%/0.002% bright/faint parallax relative error, and all Hipparcos stars.</div>
-
-- **Type:** `catalog-gaia`
-- **Dataset version:** v1
-- **Minimum Gaia Sky version:** 3.6.1
-- **Size:** 51.9MiB <span class='unimportant'>(54472471)</span>
-- **Number of objects:** 646.4k <span class='unimportant'>(646400)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/014-best/v01_20250530/index.html](https://repository.gaiasky.space/catalog/dr3/014-best/v01_20250530/index.html)
 </div>
 </article>
 </details>
@@ -774,114 +452,6 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
    - [https://arxiv.org/abs/1805.00425](https://arxiv.org/abs/1805.00425)
 - **Files:**
      - [https://repository.gaiasky.space/catalog/gd1/v02_20221116/index.html](https://repository.gaiasky.space/catalog/gd1/v02_20221116/index.html)
-</div>
-</article>
-</details>
-
-<a href='#catalog-whitedwarfs-dr2'></a><details id="catalog-whitedwarfs-dr2">
-<summary>
-<h3>DR2 White Dwarfs <span class="replaced-warning" title="Replaced by: catalog-whitedwarfs-edr3">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/wd/dr2/v03_20221115/index.html' title='DR2 White Dwarfs files'>🔗</a></span>
-<a href='gaiasky://load?dataset=catalog-whitedwarfs-dr2' title='Open "DR2 White Dwarfs" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-tabler-stars-filled" title="Type: catalog-gaia"></i> <code title="Key: catalog-whitedwarfs-dr2">catalog-whitedwarfs-dr2</code></h3>
-<img src="/img/datasets/catalog-gaia.jpg" title="catalog-gaia"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>White dwarfs catalog (+ 10 mag) based on Gaia DR2 data, by Gentile Fusillo et al. 2018, MNRAS 482, 4579.  256082 white dwarfs.</div>
-
-- **Type:** `catalog-gaia`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 120.7MiB <span class='unimportant'>(126516020)</span>
-- **Number of objects:** 256.08k <span class='unimportant'>(256082)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [catalog-whitedwarfs-edr3](#catalog-whitedwarfs-edr3)
-- **Sources/links:**
-   - [http://adsabs.harvard.edu/abs/2019MNRAS.482.4570G](http://adsabs.harvard.edu/abs/2019MNRAS.482.4570G)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/wd/dr2/v03_20221115/index.html](https://repository.gaiasky.space/catalog/wd/dr2/v03_20221115/index.html)
-</div>
-</article>
-</details>
-
-<a href='#catalog-variablestars-dr2'></a><details id="catalog-variablestars-dr2">
-<summary>
-<h3>Gaia DR2 Cepheid and RR Lyrae <span class="replaced-warning" title="Replaced by: catalog-variablestars-dr3">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/variable/dr2/v03_20221115/index.html' title='Gaia DR2 Cepheid and RR Lyrae files'>🔗</a></span>
-<a href='gaiasky://load?dataset=catalog-variablestars-dr2' title='Open "Gaia DR2 Cepheid and RR Lyrae" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-tabler-stars-filled" title="Type: catalog-gaia"></i> <code title="Key: catalog-variablestars-dr2">catalog-variablestars-dr2</code></h3>
-<img src="/img/datasets/catalog-gaia.jpg" title="catalog-gaia"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Cepheids and RR Lyrae stars in Gaia DR2, brightened up by 5 magnitudes.</div>
-
-- **Type:** `catalog-gaia`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.3.1
-- **Size:** 143.1MiB <span class='unimportant'>(150038565)</span>
-- **Number of objects:** 106.34k <span class='unimportant'>(106339)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [catalog-variablestars-dr3](#catalog-variablestars-dr3)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de](https://gaia.ari.uni-heidelberg.de)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/variable/dr2/v03_20221115/index.html](https://repository.gaiasky.space/catalog/variable/dr2/v03_20221115/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-tiny'></a><details id="gaia-dr3-tiny">
-<summary>
-<h3>Gaia DR3 tiny <span class="replaced-warning" title="Replaced by: gaia-dr4-plx-2M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/011-tiny/v03_20240423/index.html' title='Gaia DR3 tiny files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-tiny' title='Open "Gaia DR3 tiny" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-tabler-stars-filled" title="Type: catalog-gaia"></i> <code title="Key: gaia-dr3-tiny">gaia-dr3-tiny</code></h3>
-<img src="/img/datasets/catalog-gaia.jpg" title="catalog-gaia"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with a tiny number of stars. Contains all stars with up to 1%/0.01% bright/faint parallax relative error, and all Hipparcos stars.</div>
-
-- **Type:** `catalog-gaia`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.6.1
-- **Size:** 197.4MiB <span class='unimportant'>(206947413)</span>
-- **Number of objects:** 2.55M <span class='unimportant'>(2552302)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-plx-2M](#gaia-dr4-plx-2M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/011-tiny/v03_20240423/index.html](https://repository.gaiasky.space/catalog/dr3/011-tiny/v03_20240423/index.html)
-</div>
-</article>
-</details>
-
-<a href='#gaia-dr3-weeny'></a><details id="gaia-dr3-weeny">
-<summary>
-<h3>Gaia DR3 weeny <span class="replaced-warning" title="Replaced by: gaia-dr4-plx-2M">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/dr3/012-weeny/v03_20240423/index.html' title='Gaia DR3 weeny files'>🔗</a></span>
-<a href='gaiasky://load?dataset=gaia-dr3-weeny' title='Open "Gaia DR3 weeny" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-tabler-stars-filled" title="Type: catalog-gaia"></i> <code title="Key: gaia-dr3-weeny">gaia-dr3-weeny</code></h3>
-<img src="/img/datasets/catalog-gaia.jpg" title="catalog-gaia"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Star catalog based on Gaia DR3 with only the very best stars in terms of parallax relative error. Contains all stars with up to 0.8%/0.01% bright/faint parallax relative error, and all Hipparcos stars.</div>
-
-- **Type:** `catalog-gaia`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.6.1
-- **Size:** 150.6MiB <span class='unimportant'>(157904615)</span>
-- **Number of objects:** 1.94M <span class='unimportant'>(1939279)</span>
-- **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
-- **Replaced by:**
-    - [gaia-dr4-plx-2M](#gaia-dr4-plx-2M)
-- **Sources/links:**
-   - [https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository](https://gaia.ari.uni-heidelberg.de/gaiasky/files/repository)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/dr3/012-weeny/v03_20240423/index.html](https://repository.gaiasky.space/catalog/dr3/012-weeny/v03_20240423/index.html)
 </div>
 </article>
 </details>
@@ -1313,40 +883,6 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 </article>
 </details>
 
-<a href='#catalog-asteroids-fpr'></a><details id="catalog-asteroids-fpr">
-<summary>
-<h3>Asteroids and SSO (Gaia FPR) <span class="replaced-warning" title="Replaced by: catalog-asteroids-dr4">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/sso/fpr/004_20260331/index.html' title='Asteroids and SSO (Gaia FPR) files'>🔗</a></span>
-<a href='gaiasky://load?dataset=catalog-asteroids-fpr' title='Open "Asteroids and SSO (Gaia FPR)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-game-icons-asteroid" title="Type: catalog-sso"></i> <code title="Key: catalog-asteroids-fpr">catalog-asteroids-fpr</code></h3>
-<img src="/img/datasets/catalog-sso.jpg" title="catalog-sso"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>More than 150k asteroids and other SSO, based on Gaia FPR (Focused Product Release) data. This dataset contains the astrometry of asteroids collected by Gaia over 66 months.</div>
-
-- **Type:** `catalog-sso`
-- **Dataset version:** v4
-- **Minimum Gaia Sky version:** 3.7.2
-- **Size:** 21.3MiB <span class='unimportant'>(22338745)</span>
-- **Number of objects:** 156.76k <span class='unimportant'>(156762)</span>
-- **Creator:** Toni Sagristà, tsagrista@ari.uni-heidelberg.de
-- **Replaces:**
-    - [catalog-asteroids-dr2](#catalog-asteroids-dr2)
-    - [catalog-asteroids-dr3](#catalog-asteroids-dr3)
-    - [catalog-asteroids-dr3-nea](#catalog-asteroids-dr3-nea)
-    - [catalog-asteroids-dr3-trojan](#catalog-asteroids-dr3-trojan)
-- **Replaced by:**
-    - [catalog-asteroids-dr4](#catalog-asteroids-dr4)
-- **Sources/links:**
-   - [https://www.cosmos.esa.int/web/gaia/fpr](https://www.cosmos.esa.int/web/gaia/fpr)
-   - [https://gea.esac.esa.int/archive](https://gea.esac.esa.int/archive)
-   - [https://gaiasky.space/resources/datasets](https://gaiasky.space/resources/datasets)
-- **Files:**
-     - [https://repository.gaiasky.space/catalog/sso/fpr/004_20260331/index.html](https://repository.gaiasky.space/catalog/sso/fpr/004_20260331/index.html)
-</div>
-</article>
-</details>
-
 <h2 id='system'>Exoplanets and extrasolar systems</h2>
 <a href='#system-exonia'></a><details id="system-exonia">
 <summary>
@@ -1405,6 +941,35 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
    - [https://www.cosmos.esa.int/web/gaia/dr4](https://www.cosmos.esa.int/web/gaia/dr4)
 - **Files:**
      - [https://repository.gaiasky.space/systems/catalog-dr4-black-holes/v01_20261113/index.html](https://repository.gaiasky.space/systems/catalog-dr4-black-holes/v01_20261113/index.html)
+</div>
+</article>
+</details>
+
+<a href='#gaia-dr4-exoplanets'></a><details id="gaia-dr4-exoplanets">
+<summary>
+<h3>Gaia DR4 Exoplanet Candidates <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/gaia-dr4-exoplanets//v01_20261207/index.html' title='Gaia DR4 Exoplanet Candidates files'>🔗</a></span>
+<a href='gaiasky://load?dataset=gaia-dr4-exoplanets' title='Open "Gaia DR4 Exoplanet Candidates" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
+<br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: gaia-dr4-exoplanets">gaia-dr4-exoplanets</code></h3>
+<img src="/img/datasets/system.jpg" title="system"></img>
+</summary>
+<article>
+<div class='article-content'>
+<div class='description'>Host systems of the Gaia DR4 exoplanet candidate sample, built from the Gaia non-single-star tables (nss_two_body_orbit, nss_multiple_orbits and nss_masses, each with its supplementary table). At catalogue scale one marker is drawn per host source, coloured by the adopted solution type. When approaching a system the marker is replaced by the host star and, when a single solution can be associated unambiguously, one companion on its Keplerian orbit. Hosts with competing or unusable solutions stay as markers. The companion is an unresolved photocentre or spectroscopic companion: it is not a confirmed planet. Orbital elements are the published NSS fit; the semi-major axis is derived from the period and the published component masses with Kepler's third law, and radii, colours, rotation and textures are procedurally generated (planet visuals are not derived from scientific data!). Inputs and counts are recorded in build-report.json. Note that the host stars are also part of the star catalogues, so expect duplicate objects. Candidate systems are represetned with blue-ish ringled planet icons with a G at the center, for Gaia.</div>
+
+- **Type:** `system`
+- **Dataset version:** v1
+- **Minimum Gaia Sky version:** 4.0.0
+- **Size:** 2.4MiB <span class='unimportant'>(2514669)</span>
+- **Number of objects:** N/A <span class='unimportant'>(N/A)</span>
+- **Creator:** Toni Sagristà, tsagrista@ari.uni-heidelberg.de
+- **Credits:**
+   - ESA/Gaia/DPAC
+   - Gaia Collaboration
+- **Sources/links:**
+   - [https://www.cosmos.esa.int/web/gaia/data-release-4](https://www.cosmos.esa.int/web/gaia/data-release-4)
+   - [https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/)
+- **Files:**
+     - [https://repository.gaiasky.space/systems/gaia-dr4-exoplanets//v01_20261207/index.html](https://repository.gaiasky.space/systems/gaia-dr4-exoplanets//v01_20261207/index.html)
 </div>
 </article>
 </details>
@@ -1526,7 +1091,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 
 <a href='#nasa-exoplanet-archive'></a><details id="nasa-exoplanet-archive">
 <summary>
-<h3>NASA Exoplanet Archive <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v03_20260625/index.html' title='NASA Exoplanet Archive files'>🔗</a></span>
+<h3>NASA Exoplanet Archive <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v04_20261207/index.html' title='NASA Exoplanet Archive files'>🔗</a></span>
 <a href='gaiasky://load?dataset=nasa-exoplanet-archive' title='Open "NASA Exoplanet Archive" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: nasa-exoplanet-archive">nasa-exoplanet-archive</code></h3>
 <img src="/img/datasets/nasa-exoplanet-archive.jpg" title="nasa-exoplanet-archive"></img>
@@ -1538,7 +1103,7 @@ The systems in this dataset are shown with glyphs according to the number of pla
 Note that this dataset also includes the stars as defined in the NASA Exoplanet Archive, so if you already have a star catalog you will end up with duplicate objects.</div>
 
 - **Type:** `system`
-- **Dataset version:** v3
+- **Dataset version:** v4
 - **Minimum Gaia Sky version:** 3.7.1
 - **Size:** 18.8MiB <span class='unimportant'>(19668671)</span>
 - **Number of objects:** 9.79k <span class='unimportant'>(9793)</span>
@@ -1551,7 +1116,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 - **Sources/links:**
    - [http://exoplanetarchive.ipac.caltech.edu](http://exoplanetarchive.ipac.caltech.edu)
 - **Files:**
-     - [https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v03_20260625/index.html](https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v03_20260625/index.html)
+     - [https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v04_20261207/index.html](https://repository.gaiasky.space/systems/nasa-exoplanet-archive//v04_20261207/index.html)
 </div>
 </article>
 </details>
@@ -1598,44 +1163,6 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 - **Creator:** Toni Sagristà, tsagrsita@ari.uni-heidelberg.de
 - **Files:**
      - [https://repository.gaiasky.space/systems/dr3/wd0141-675/v02_20221116/index.html](https://repository.gaiasky.space/systems/dr3/wd0141-675/v02_20221116/index.html)
-</div>
-</article>
-</details>
-
-<a href='#system-gaia-bhs'></a><details id="system-gaia-bhs">
-<summary>
-<h3>Gaia DR3 black holes <span class="replaced-warning" title="Replaced by: catalog-dr4-black-holes">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/system-gaia-bhs/v002_20251018/index.html' title='Gaia DR3 black holes files'>🔗</a></span>
-<a href='gaiasky://load?dataset=system-gaia-bhs' title='Open "Gaia DR3 black holes" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: system-gaia-bhs">system-gaia-bhs</code></h3>
-<img src="/img/datasets/system.jpg" title="system"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>This dataset contains the systems of three black holes discovered by Gaia until DR3 (named BH1, BH2, and BH3).
-Gaia BH1 is the first dormant black hole candidate. The system contains a slowly rotating G dwarf of 0.92 solar masses orbits around a dark object of 9.62+-0.18 solar masses, which is very likely a BH. The orbital period of the BH is 185.6 days.
-Gaia BH2 is in a system with a 1 solar mass red giant plus a dark companion with mass 2.89+-0.3 solar masses, that is very likely a BH. The orbital period of BH2 is 1277 days.
-Gaia BH3 is a system which includes the BH3 star and the 33 solar mass dormant black hole. The system sits at about 590 pc (1926 light years) from us, in a halo orbit around the Milky Way. It is the most massive stellar black hole found to date in our Galaxy. The dormant black hole was found in the preliminary Gaia DR4 astrometry. A 0.76+-0.05 solar mass very metal-poor giant plus a dark companion with mass 32.70+-1.46 solar masses, that is very likely a BH. The orbital period is 4253 days. Paper: Discovery of a dormant 33 solar-masses black hole in pre-release Gaia astrometry, Gaia Collaboration, et al., 2024.</div>
-
-- **Type:** `system`
-- **Dataset version:** v2
-- **Minimum Gaia Sky version:** 3.6.5
-- **Size:** 384.8KiB <span class='unimportant'>(393999)</span>
-- **Number of objects:** 6 <span class='unimportant'>(6)</span>
-- **Creator:** Toni Sagristà
-- **Credits:**
-   - ESA/Gaia/DPAC
-- **Replaces:**
-    - [system-gaia-BH1](#system-gaia-BH1)
-    - [system-gaia-BH2](#system-gaia-BH2)
-    - [system-gaia-BH3](#system-gaia-BH3)
-- **Replaced by:**
-    - [catalog-dr4-black-holes](#catalog-dr4-black-holes)
-- **Sources/links:**
-   - [https://academic.oup.com//article/521/3/4323/7093135](https://academic.oup.com//article/521/3/4323/7093135)
-   - [https://academic.oup.com/mnras/article/521/3/4323/7093135](https://academic.oup.com/mnras/article/521/3/4323/7093135)
-   - [https://www.esa.int/Science_Exploration/Space_Science/Gaia/Sleeping_giant_surprises_Gaia_scientists](https://www.esa.int/Science_Exploration/Space_Science/Gaia/Sleeping_giant_surprises_Gaia_scientists)
-- **Files:**
-     - [https://repository.gaiasky.space/systems/system-gaia-bhs/v002_20251018/index.html](https://repository.gaiasky.space/systems/system-gaia-bhs/v002_20251018/index.html)
 </div>
 </article>
 </details>
@@ -1719,87 +1246,6 @@ Gaia BH3 is a system which includes the BH3 star and the 33 solar mass dormant b
    - [https://gruze.org/posters_dr3/readme.pdf](https://gruze.org/posters_dr3/readme.pdf)
 - **Files:**
      - [https://repository.gaiasky.space/meshes/dr3/stars/v01_20221117/index.html](https://repository.gaiasky.space/meshes/dr3/stars/v01_20221117/index.html)
-</div>
-</article>
-</details>
-
-<a href='#mesh-dust-dr2'></a><details id="mesh-dust-dr2">
-<summary>
-<h3>Dust iso-density maps (Gaia DR2) <span class="replaced-warning" title="Replaced by: mesh-dust-dr3">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/meshes/dr2/dust/v04_20230704/index.html' title='Dust iso-density maps (Gaia DR2) files'>🔗</a></span>
-<a href='gaiasky://load?dataset=mesh-dust-dr2' title='Open "Dust iso-density maps (Gaia DR2)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-game-icons-mesh-network" title="Type: mesh"></i> <code title="Key: mesh-dust-dr2">mesh-dust-dr2</code></h3>
-<img src="/img/datasets/mesh.jpg" title="mesh"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Dust isosurface meshes (15% and 60% density) based on Gaia DR2 by Kevin Jardine.</div>
-
-- **Type:** `mesh`
-- **Dataset version:** v4
-- **Minimum Gaia Sky version:** 3.5.0
-- **Size:** 2.7MiB <span class='unimportant'>(2828309)</span>
-- **Number of objects:** 2 <span class='unimportant'>(2)</span>
-- **Creator:** Kevin Jardine, Toni Sagristà
-- **Replaced by:**
-    - [mesh-dust-dr3](#mesh-dust-dr3)
-- **Sources/links:**
-   - [http://galaxymap.org](http://galaxymap.org)
-- **Files:**
-     - [https://repository.gaiasky.space/meshes/dr2/dust/v04_20230704/index.html](https://repository.gaiasky.space/meshes/dr2/dust/v04_20230704/index.html)
-</div>
-</article>
-</details>
-
-<a href='#mesh-hii-dr2'></a><details id="mesh-hii-dr2">
-<summary>
-<h3>HII regions map (Gaia DR2) <span class="replaced-warning" title="Replaced by: mesh-hii-dr3">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/meshes/dr2/hii/v04_20230704/index.html' title='HII regions map (Gaia DR2) files'>🔗</a></span>
-<a href='gaiasky://load?dataset=mesh-hii-dr2' title='Open "HII regions map (Gaia DR2)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-game-icons-mesh-network" title="Type: mesh"></i> <code title="Key: mesh-hii-dr2">mesh-hii-dr2</code></h3>
-<img src="/img/datasets/mesh.jpg" title="mesh"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>HII regions (clouds of partially ionized gas) based on DR2 data, produced by Kevin Jardine.</div>
-
-- **Type:** `mesh`
-- **Dataset version:** v4
-- **Minimum Gaia Sky version:** 3.5.0
-- **Size:** 2.4MiB <span class='unimportant'>(2475017)</span>
-- **Number of objects:** 1 <span class='unimportant'>(1)</span>
-- **Creator:** Kevin Jardine, Toni Sagristà
-- **Replaced by:**
-    - [mesh-hii-dr3](#mesh-hii-dr3)
-- **Sources/links:**
-   - [http://galaxymap.org](http://galaxymap.org)
-- **Files:**
-     - [https://repository.gaiasky.space/meshes/dr2/hii/v04_20230704/index.html](https://repository.gaiasky.space/meshes/dr2/hii/v04_20230704/index.html)
-</div>
-</article>
-</details>
-
-<a href='#mesh-stardensity-dr2'></a><details id="mesh-stardensity-dr2">
-<summary>
-<h3>Star density map (Gaia DR2) <span class="replaced-warning" title="Replaced by: mesh-stardensity-dr3">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/meshes/dr2/isodensity/v03_20230704/index.html' title='Star density map (Gaia DR2) files'>🔗</a></span>
-<a href='gaiasky://load?dataset=mesh-stardensity-dr2' title='Open "Star density map (Gaia DR2)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-game-icons-mesh-network" title="Type: mesh"></i> <code title="Key: mesh-stardensity-dr2">mesh-stardensity-dr2</code></h3>
-<img src="/img/datasets/mesh.jpg" title="mesh"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>Hot star iso-surface density maps based on Gaia DR2 data. Contains eight iso-density surface maps of hot stars for different preset values</div>
-
-- **Type:** `mesh`
-- **Dataset version:** v3
-- **Minimum Gaia Sky version:** 3.5.0
-- **Size:** 159.9MiB <span class='unimportant'>(167662284)</span>
-- **Number of objects:** 8 <span class='unimportant'>(8)</span>
-- **Creator:** Kevin Jardine, Toni Sagristà
-- **Replaced by:**
-    - [mesh-stardensity-dr3](#mesh-stardensity-dr3)
-- **Sources/links:**
-   - [http://galaxymap.org](http://galaxymap.org)
-- **Files:**
-     - [https://repository.gaiasky.space/meshes/dr2/isodensity/v03_20230704/index.html](https://repository.gaiasky.space/meshes/dr2/isodensity/v03_20230704/index.html)
 </div>
 </article>
 </details>
@@ -2278,33 +1724,6 @@ The reference surface for all LRO data is a sphere of radius 1737.4 km. LOLA's g
    - [https://visibleearth.nasa.gov/collection/1484/blue-marble](https://visibleearth.nasa.gov/collection/1484/blue-marble)
 - **Files:**
      - [https://repository.gaiasky.space/vt/vt-earth-diffuse-sentinel/000_20250711/index.html](https://repository.gaiasky.space/vt/vt-earth-diffuse-sentinel/000_20250711/index.html)
-</div>
-</article>
-</details>
-
-<a href='#vt-earth-diffuse-nasa'></a><details id="vt-earth-diffuse-nasa">
-<summary>
-<h3>128K Earth surface VT (NASA) <span class="replaced-warning" title="Replaced by: vt-earth-diffuse-sentinel">⚠️</span> <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/vt/vt-earth-diffuse-nasa/000_20230125/index.html' title='128K Earth surface VT (NASA) files'>🔗</a></span>
-<a href='gaiasky://load?dataset=vt-earth-diffuse-nasa' title='Open "128K Earth surface VT (NASA)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
-<br/><i class="gs-mdi-grid" title="Type: virtualtex-pack"></i> <code title="Key: vt-earth-diffuse-nasa">vt-earth-diffuse-nasa</code></h3>
-<img src="/img/datasets/virtualtex-pack.jpg" title="virtualtex-pack"></img>
-</summary>
-<article>
-<div class='article-content'>
-<div class='description'>128K Surface virtual texture for the Earth, with 7 global levels and 4 more on the UK. Levels 0-6 extracted from NASA's visible Earth portal, levels 7-10 from Jestr's Celestia dataset.</div>
-
-- **Type:** `virtualtex-pack`
-- **Dataset version:** v0
-- **Minimum Gaia Sky version:** 3.4.0
-- **Size:** 1.3GiB <span class='unimportant'>(1427321218)</span>
-- **Number of objects:** 1 <span class='unimportant'>(1)</span>
-- **Creator:** Toni Sagristà
-- **Replaced by:**
-    - [vt-earth-diffuse-sentinel](#vt-earth-diffuse-sentinel)
-- **Sources/links:**
-   - [https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry](https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry)
-- **Files:**
-     - [https://repository.gaiasky.space/vt/vt-earth-diffuse-nasa/000_20230125/index.html](https://repository.gaiasky.space/vt/vt-earth-diffuse-nasa/000_20230125/index.html)
 </div>
 </article>
 </details>
