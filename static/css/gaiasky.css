@@ -1622,6 +1622,20 @@ figure.vid-post video {
   text-align: center;
 }
 
+/*--------- Bluesky embeds ------------*/
+.bsky-embed {
+  display: flex;
+  justify-content: center;
+  margin: 1.5em auto;
+}
+
+.bsky-embed .bluesky-embed,
+.bsky-embed iframe {
+  max-width: 100%;
+  margin: 0;
+  border: none;
+}
+
 /*--------- Pagination ------------*/
 .pagination {
   text-align: center;

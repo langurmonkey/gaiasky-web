@@ -1,0 +1,35 @@
+<!--
+  Embeds a Bluesky post, centered. Uses Bluesky's own embed script, which
+  replaces the blockquote with an iframe.
+
+  Attributes:
+  - uri   - the at:// URI of the post (required)
+  - cid   - the CID of the post record (required)
+  - color - embed color mode: system (default), light, dark
+  - class - extra classes on the wrapper
+
+  The URI and CID come from the post's "Embed post" code on bsky.app.
+-->
+{{- $uri := .Get "uri" -}}
+{{- $cid := .Get "cid" -}}
+{{- if not (and $uri $cid) -}}
+  {{- errorf "bsky shortcode needs 'uri' and 'cid' (post %s)" .Page.File.Path -}}
+{{- end -}}
+{{- $color := .Get "color" | default "system" -}}
+{{- /* at://did:plc:xxxx/app.bsky.feed.post/3kabc -> did and record key, for the no-JS link */ -}}
+{{- $rest := replaceRE `^at://` "" $uri -}}
+{{- $did := index (split $rest "/") 0 -}}
+{{- $rkey := path.Base $uri -}}
+{{- $href := printf "https://bsky.app/profile/%s/post/%s" $did $rkey -}}
+
+<div class="bsky-embed{{ with .Get "class" }} {{ . }}{{ end }}">
+    {{- /* safeURL: Go's html/template strips unknown schemes (at://) to #ZgotmplZ */ -}}
+    <blockquote class="bluesky-embed" data-bluesky-uri="{{ $uri | safeURL }}" data-bluesky-cid="{{ $cid }}" data-bluesky-embed-color-mode="{{ $color }}">
+        <p><a href="{{ $href }}">View this post on Bluesky</a></p>
+    </blockquote>
+</div>
+{{- /* One loader per page; deferred so every blockquote on the page is parsed before it runs */ -}}
+{{- if not (.Page.Store.Get "bskyEmbed") -}}
+{{- .Page.Store.Set "bskyEmbed" true -}}
+<script defer src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
+{{- end -}}
