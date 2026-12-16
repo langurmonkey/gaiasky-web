@@ -14,7 +14,7 @@ Click on the dataset title to reveal more information.
 <h2 id='data-pack'>Data packs</h2>
 <a href='#default-data'></a><details id="default-data">
 <summary>
-<h3>Base data pack <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/basedata/v068_20261130/index.html' title='Base data pack files'>🔗</a></span>
+<h3>Base data pack <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/basedata/v069_20261214/index.html' title='Base data pack files'>🔗</a></span>
 <a href='gaiasky://load?dataset=default-data' title='Open "Base data pack" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-mdi-database-outline" title="Type: data-pack"></i> <code title="Key: default-data">default-data</code></h3>
 <img src="/img/datasets/default-data.jpg" title="default-data"></img>
@@ -25,9 +25,9 @@ Click on the dataset title to reveal more information.
 Contains the solar system planets and moons, minor planets, satellites, orbits, constellations, the Milky Way, grids, locations and other important objects. Without this data pack Gaia Sky won't start.</div>
 
 - **Type:** `data-pack`
-- **Dataset version:** v68
-- **Minimum Gaia Sky version:** 4.0.0
-- **Size:** 116.7MiB <span class='unimportant'>(122399444)</span>
+- **Dataset version:** v69
+- **Minimum Gaia Sky version:** 4.0.2
+- **Size:** 171.4MiB <span class='unimportant'>(179763839)</span>
 - **Number of objects:** 9.93k <span class='unimportant'>(9933)</span>
 - **Creator:** Toni Sagristà, tsagrista@ari.uni-heidelberg.de
 - **Credits:**
@@ -40,12 +40,13 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
    - Solar System Scope, www.solarsystemscope.com
    - Tom Patterson, www.shadedrelief.com
    - Phil Stooke, Grant Hutchison
-   - Robero Zacco, NASA New Horizons, JPL Solar System Dynamics.
+   - Robero Zacco, NASA New Horizons, JPL Solar System Dynamics
+   - Johan Meuris, Constellation art (with additional cubemap projection)
 - **Sources/links:**
    - [https://repository.gaiasky.space/basedata](https://repository.gaiasky.space/basedata)
    - [https://gaiasky.space/resources/datasets](https://gaiasky.space/resources/datasets)
 - **Files:**
-     - [https://repository.gaiasky.space/basedata/v068_20261130/index.html](https://repository.gaiasky.space/basedata/v068_20261130/index.html)
+     - [https://repository.gaiasky.space/basedata/v069_20261214/index.html](https://repository.gaiasky.space/basedata/v069_20261214/index.html)
 </div>
 </article>
 </details>
@@ -886,7 +887,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h2 id='system'>Exoplanets and extrasolar systems</h2>
 <a href='#system-exonia'></a><details id="system-exonia">
 <summary>
-<h3>Exonia extrasolar system <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/exonia/v04_20260109/index.html' title='Exonia extrasolar system files'>🔗</a></span>
+<h3>Exonia extrasolar system <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/exonia/v05_20261214/index.html' title='Exonia extrasolar system files'>🔗</a></span>
 <a href='gaiasky://load?dataset=system-exonia' title='Open "Exonia extrasolar system" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: system-exonia">system-exonia</code></h3>
 <img src="/img/datasets/system.jpg" title="system"></img>
@@ -896,15 +897,18 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <div class='description'>A made-up, partially procedurally generated extra-solar system with two stars, four planets and a moon.</div>
 
 - **Type:** `system`
-- **Dataset version:** v4
-- **Minimum Gaia Sky version:** 3.7.1
+- **Dataset version:** v5
+- **Minimum Gaia Sky version:** 4.0.0
 - **Size:** 2.5MiB <span class='unimportant'>(2663993)</span>
 - **Number of objects:** 7 <span class='unimportant'>(7)</span>
-- **Creator:** N/A
+- **Creator:** Toni Sagristà, tsagrista@ari.uni-heidelberg.de
+- **Credits:**
+   - Gaia Sky development team
 - **Sources/links:**
    - [https://repository.gaiasky.space/systems/exonia](https://repository.gaiasky.space/systems/exonia)
+   - [https://gaiasky.space/resources/datasets](https://gaiasky.space/resources/datasets)
 - **Files:**
-     - [https://repository.gaiasky.space/systems/exonia/v04_20260109/index.html](https://repository.gaiasky.space/systems/exonia/v04_20260109/index.html)
+     - [https://repository.gaiasky.space/systems/exonia/v05_20261214/index.html](https://repository.gaiasky.space/systems/exonia/v05_20261214/index.html)
 </div>
 </article>
 </details>
