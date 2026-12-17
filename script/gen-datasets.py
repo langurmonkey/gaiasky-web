@@ -5,6 +5,7 @@ import gzip
 import io
 import json
 import os.path
+import subprocess
 from pathlib import Path
 
 import requests
@@ -205,6 +206,50 @@ for dstype in datasets_by_type:
         )
     )
 
+# Image for a dataset: an existing <key>.jpg if there is one, else the first
+# image the dataset ships (its "images" list), squared to 300x300. Datasets
+# without either fall back to the per-type <type>.jpg in the caller.
+def dataset_image(key, dataset):
+    """Return the image file name for this dataset, or None."""
+    imgdir = os.path.join(webdir, "static/img/datasets/")
+    dest = os.path.join(imgdir, f"{key}.jpg")
+    if os.path.isfile(dest):
+        return f"{key}.jpg"
+
+    imgs = dataset.get("images") or []
+    if not imgs:
+        return None
+
+    url = update_link(imgs[0], base_url)
+    try:
+        r = requests.get(url, timeout=30)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  ! image for {key} failed: {e}")
+        return None
+
+    src = os.path.join(imgdir, f".{key}.src")
+    with open(src, "wb") as fh:
+        fh.write(r.content)
+    try:
+        # Square, centred; transparent corners flattened onto the summary bar colour
+        subprocess.run(
+            [
+                "magick", src, "-resize", "300x300^", "-gravity", "center",
+                "-extent", "300x300", "-background", "#555555", "-flatten",
+                "-quality", "82", "-strip", dest,
+            ],
+            check=True,
+        )
+    except Exception as e:
+        print(f"  ! could not convert image for {key}: {e}")
+        return None
+    finally:
+        os.remove(src)
+    print(f"  image for {key}: {url.split('/')[-1]} -> {key}.jpg")
+    return f"{key}.jpg"
+
+
 # Generate Markdown
 markdown_content = []
 webdir = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
@@ -239,14 +284,10 @@ for dstype, datasets in datasets_by_type.items():
         # Format byte size
         size_pretty = sizeof_fmt(int(size_bytes))
         # Image
-        imgkey = Path(os.path.join(webdir, "static/img/datasets/", f"{key}.jpg"))
-        imgtype = Path(os.path.join(webdir, "static/img/datasets/", f"{dstype}.jpg"))
-        if imgkey.is_file():
-            img = f"{key}.jpg"
-        elif imgtype.is_file():
-            img = f"{dstype}.jpg"
-        else:
-            img = None
+        img = dataset_image(key, dataset)
+        if img is None:
+            imgtype = Path(os.path.join(webdir, "static/img/datasets/", f"{dstype}.jpg"))
+            img = f"{dstype}.jpg" if imgtype.is_file() else None
 
         # Warning icon if this dataset is replaced by others
         replaced_warning = ""

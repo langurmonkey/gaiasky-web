@@ -463,7 +463,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h3>ATNF Pulsar Catalogue <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/atnf-pulsars/v01_20260630/index.html' title='ATNF Pulsar Catalogue files'>🔗</a></span>
 <a href='gaiasky://load?dataset=catalog-atnf-pulsars' title='Open "ATNF Pulsar Catalogue" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-game-icons-stars-stack" title="Type: catalog-star"></i> <code title="Key: catalog-atnf-pulsars">catalog-atnf-pulsars</code></h3>
-<img src="/img/datasets/catalog-star.jpg" title="catalog-star"></img>
+<img src="/img/datasets/catalog-atnf-pulsars.jpg" title="catalog-atnf-pulsars"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -542,7 +542,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h3>Gaia DR4 Quasars <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/qso/dr4/v01_20261204/index.html' title='Gaia DR4 Quasars files'>🔗</a></span>
 <a href='gaiasky://load?dataset=catalog-dr4-qso' title='Open "Gaia DR4 Quasars" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-streamline-galaxy-2-solid" title="Type: catalog-gal"></i> <code title="Key: catalog-dr4-qso">catalog-dr4-qso</code></h3>
-<img src="/img/datasets/catalog-gal.jpg" title="catalog-gal"></img>
+<img src="/img/datasets/catalog-dr4-qso.jpg" title="catalog-dr4-qso"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -853,7 +853,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h3>Asteroids and SSO (Gaia DR4) <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/catalog/sso/dr4/v01_20261113/index.html' title='Asteroids and SSO (Gaia DR4) files'>🔗</a></span>
 <a href='gaiasky://load?dataset=catalog-asteroids-dr4' title='Open "Asteroids and SSO (Gaia DR4)" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-game-icons-asteroid" title="Type: catalog-sso"></i> <code title="Key: catalog-asteroids-dr4">catalog-asteroids-dr4</code></h3>
-<img src="/img/datasets/catalog-sso.jpg" title="catalog-sso"></img>
+<img src="/img/datasets/catalog-asteroids-dr4.jpg" title="catalog-asteroids-dr4"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -890,7 +890,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h3>Exonia extrasolar system <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/exonia/v05_20261214/index.html' title='Exonia extrasolar system files'>🔗</a></span>
 <a href='gaiasky://load?dataset=system-exonia' title='Open "Exonia extrasolar system" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: system-exonia">system-exonia</code></h3>
-<img src="/img/datasets/system.jpg" title="system"></img>
+<img src="/img/datasets/system-exonia.jpg" title="system-exonia"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -954,7 +954,7 @@ Contains the solar system planets and moons, minor planets, satellites, orbits, 
 <h3>Gaia DR4 Exoplanet Candidates <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/systems/gaia-dr4-exoplanets//v01_20261207/index.html' title='Gaia DR4 Exoplanet Candidates files'>🔗</a></span>
 <a href='gaiasky://load?dataset=gaia-dr4-exoplanets' title='Open "Gaia DR4 Exoplanet Candidates" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-mdi-orbit" title="Type: system"></i> <code title="Key: gaia-dr4-exoplanets">gaia-dr4-exoplanets</code></h3>
-<img src="/img/datasets/system.jpg" title="system"></img>
+<img src="/img/datasets/gaia-dr4-exoplanets.jpg" title="gaia-dr4-exoplanets"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1260,7 +1260,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>Artemis I and II missions <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-artemis/v001_20260428/index.html' title='Artemis I and II missions files'>🔗</a></span>
 <a href='gaiasky://load?dataset=mission-artemis' title='Open "Artemis I and II missions" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: mission-artemis">mission-artemis</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/mission-artemis.jpg" title="mission-artemis"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1292,7 +1292,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>ESA Euclid <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/euclid/v004_20260428/index.html' title='ESA Euclid files'>🔗</a></span>
 <a href='gaiasky://load?dataset=spacecraft-euclid' title='Open "ESA Euclid" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: spacecraft-euclid">spacecraft-euclid</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/spacecraft-euclid.jpg" title="spacecraft-euclid"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1323,7 +1323,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>ESA's Gaia mission <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-gaia/v001_20260508/index.html' title='ESA's Gaia mission files'>🔗</a></span>
 <a href='gaiasky://load?dataset=mission-gaia' title='Open "ESA's Gaia mission" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: mission-gaia">mission-gaia</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/mission-gaia.jpg" title="mission-gaia"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1386,7 +1386,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>Hubble Space Telescope <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/hst/v003_20260428/index.html' title='Hubble Space Telescope files'>🔗</a></span>
 <a href='gaiasky://load?dataset=spacecraft-hst' title='Open "Hubble Space Telescope" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: spacecraft-hst">spacecraft-hst</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/spacecraft-hst.jpg" title="spacecraft-hst"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1414,7 +1414,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>International Space Station <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/iss/v003_20260428/index.html' title='International Space Station files'>🔗</a></span>
 <a href='gaiasky://load?dataset=spacecraft-iss' title='Open "International Space Station" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: spacecraft-iss">spacecraft-iss</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/spacecraft-iss.jpg" title="spacecraft-iss"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1443,7 +1443,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>James Webb Space Telescope <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/jwst/v005_20260428/index.html' title='James Webb Space Telescope files'>🔗</a></span>
 <a href='gaiasky://load?dataset=spacecraft-jwst' title='Open "James Webb Space Telescope" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: spacecraft-jwst">spacecraft-jwst</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/spacecraft-jwst.jpg" title="spacecraft-jwst"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1473,7 +1473,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>Nancy Grace Roman Space Telescope <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-ngrst/v01_20261217/index.html' title='Nancy Grace Roman Space Telescope files'>🔗</a></span>
 <a href='gaiasky://load?dataset=mission-ngrst' title='Open "Nancy Grace Roman Space Telescope" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: mission-ngrst">mission-ngrst</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/mission-ngrst.jpg" title="mission-ngrst"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1504,7 +1504,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>Pioneer 10 and 11 missions <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-pioneer/v001_20260428/index.html' title='Pioneer 10 and 11 missions files'>🔗</a></span>
 <a href='gaiasky://load?dataset=mission-pioneer' title='Open "Pioneer 10 and 11 missions" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: mission-pioneer">mission-pioneer</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/mission-pioneer.jpg" title="mission-pioneer"></img>
 </summary>
 <article>
 <div class='article-content'>
@@ -1535,7 +1535,7 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 <h3>Voyager 1 and 2 <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/voyagers/v003_20260428/index.html' title='Voyager 1 and 2 files'>🔗</a></span>
 <a href='gaiasky://load?dataset=spacecraft-voyagers' title='Open "Voyager 1 and 2" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
 <br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: spacecraft-voyagers">spacecraft-voyagers</code></h3>
-<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+<img src="/img/datasets/spacecraft-voyagers.jpg" title="spacecraft-voyagers"></img>
 </summary>
 <article>
 <div class='article-content'>
