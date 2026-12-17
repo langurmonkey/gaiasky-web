@@ -3,7 +3,6 @@ title: Features
 subtitle: >
   Gaia Sky is packed with features that will make your head spin
 content:
-
   - icon: gs-raphael-opensource
     name: Open source
     text: >
@@ -92,7 +91,7 @@ content:
   - icon: gs-clarity-language-solid
     name: Internationalized
     text: >
-      Translated to Bulgarian, Catalan, English, French, German, Italian, Japanese, Simplified Chinese, Slovenian, Spanish, and Turkish.
+      Translated to Bulgarian, Catalan, English, French, German, Italian, Japanese, Russian, Simplified Chinese, Slovenian, Spanish, and Turkish.
 
   - icon: gs-solar-gamepad-bold
     name: Gamepad support
@@ -103,4 +102,3 @@ content:
     name: Camera paths
     text: >
       Record and playback camera path files to persist your trips around the galaxy. Includes a fully-fetaured keyframe system with optional [OptFlowCam](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.15056) export.
-
