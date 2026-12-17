@@ -103,9 +103,7 @@ def type_name(type):
 
 
 # Load JSON from a gzipped URL
-json_gz_url = (
-    "https://repository.gaiasky.space/gaiasky-data/gaiasky-data_v017.min.json.gz"
-)
+json_gz_url = "https://repository.gaiasky.space/gaiasky-data.json.gz"
 
 
 response = requests.get(json_gz_url)

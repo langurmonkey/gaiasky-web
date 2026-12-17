@@ -1468,6 +1468,37 @@ Note that this dataset also includes the stars as defined in the NASA Exoplanet 
 </article>
 </details>
 
+<a href='#mission-ngrst'></a><details id="mission-ngrst">
+<summary>
+<h3>Nancy Grace Roman Space Telescope <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-ngrst/v01_20261217/index.html' title='Nancy Grace Roman Space Telescope files'>🔗</a></span>
+<a href='gaiasky://load?dataset=mission-ngrst' title='Open "Nancy Grace Roman Space Telescope" in Gaia Sky. Only works with Gaia Sky 3.8.1+ installed from an OS package.' class='gs-url-protocol'><i class='gs-mdi-satellite-uplink'></i> Open in Gaia Sky</a>
+<br/><i class="gs-solar-satellite-bold" title="Type: spacecraft"></i> <code title="Key: mission-ngrst">mission-ngrst</code></h3>
+<img src="/img/datasets/spacecraft.jpg" title="spacecraft"></img>
+</summary>
+<article>
+<div class='article-content'>
+<div class='description'>The Nancy Grace Roman Space Telescope is a NASA infrared space observatory launched on 30 August 2026 on a Falcon Heavy from Kennedy Space Center. Named after NASA's first chief of astronomy, it carries a 2.4 m telescope and orbits the Sun-Earth L2 point in a large Lissajous orbit. Its Wide Field Instrument has a field of view about 100 times larger than Hubble's and is used to search for exoplanets through gravitational microlensing, to measure the growth of cosmic structure and to constrain dark energy, while the Coronagraph Instrument demonstrates starlight suppression for the direct imaging of exoplanets and debris disks.</div>
+
+- **Type:** `spacecraft`
+- **Dataset version:** v1
+- **Minimum Gaia Sky version:** 4.0.0
+- **Size:** 22.5MiB <span class='unimportant'>(23576860)</span>
+- **Number of objects:** 3 <span class='unimportant'>(3)</span>
+- **Creator:** Toni Sagristà - tsagrista@ari.uni-heidelberg.de
+- **Credits:**
+   - State vectors (trajectory): NASA Horizons system - https://ssd.jpl.nasa.gov/horizons/
+   - Gaia Sky orbit conversion: Toni Sagristà
+   - 3D model source: NASA Eyes on the Solar System, NASA/JPL-Caltech - https://eyes.nasa.gov/apps/solar-system/#/sc_roman_space_telescope
+   - 3D model adaptation for Gaia Sky: Toni Sagristà
+- **Sources/links:**
+   - [https://science.nasa.gov/mission/roman-space-telescope/](https://science.nasa.gov/mission/roman-space-telescope/)
+   - [https://ssd.jpl.nasa.gov/horizons/](https://ssd.jpl.nasa.gov/horizons/)
+- **Files:**
+     - [https://repository.gaiasky.space/extra/spacecraft/mission-ngrst/v01_20261217/index.html](https://repository.gaiasky.space/extra/spacecraft/mission-ngrst/v01_20261217/index.html)
+</div>
+</article>
+</details>
+
 <a href='#mission-pioneer'></a><details id="mission-pioneer">
 <summary>
 <h3>Pioneer 10 and 11 missions <span style='font-size: 0.4em;'><a href='https://repository.gaiasky.space/extra/spacecraft/mission-pioneer/v001_20260428/index.html' title='Pioneer 10 and 11 missions files'>🔗</a></span>
